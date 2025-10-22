@@ -1,3 +1,4 @@
 # Memory Album
 
-![Làm Gif](https://github.com/user-attachments/assets/d42628d9-8ace-47da-a548-e6b4bb0f0de6)
+<img width="449" height="550" alt="image" src="https://github.com/user-attachments/assets/a9b2395c-fbfd-4eaa-9b9a-cb01e23cee33" />
+
